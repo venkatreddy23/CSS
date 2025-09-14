@@ -1,0 +1,58 @@
+img{
+    height: 12px;
+}
+.navcontainer{  
+    cursor: pointer;
+    position:fixed;
+    left: 0;  
+    bottom: 0;
+    background-color:antiquewhite;
+    display: flex;
+    height: 200px;
+    flex-direction: column;
+    justify-content:space-between;
+}
+.navbar{
+    padding: 3px;
+    border-radius: 2px;
+    margin: 8px;
+    cursor: pointer;
+    display: flex;
+    background-color:black;
+    color: white;
+    
+    top: 0;
+    justify-content: space-between;
+}
+.container1{
+    display: flex;
+    background-color: black;
+    align-items: center;
+    color: white;
+    padding: 3px;
+    border-radius: 5px;
+    cursor: pointer;
+    justify-content: space-around;
+    margin: 10px;
+    margin-top: 50px;
+}
+.container2{
+    display: flex;
+    align-items: center;
+    background-color: black;
+    color: white;
+    justify-content: space-between;
+    border-radius: 5px;
+    margin: 150px 15px;
+    padding: 3px;
+    cursor: pointer;
+}
+body {
+  margin: 0;  
+  padding: 0;
+  background-image: url("https://images7.alphacoders.com/392/thumb-1920-392779.jpg");
+  background-size: cover;      
+  background-repeat: no-repeat; 
+  background-attachment: fixed; 
+  background-position: center;  
+}
